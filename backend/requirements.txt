@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pymongo
+redis
+pika
+python-dotenv
+pydantic
+pydantic-settings
+httpx
+pytest
+pytest-asyncio

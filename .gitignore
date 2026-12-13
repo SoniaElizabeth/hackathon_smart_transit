@@ -1,0 +1,38 @@
+# Local environment files. Keep only the shareable template.
+.env
+.env.*
+!.env.example
+.env.txt
+**/.env
+**/.env.*
+!**/.env.example
+**/.env.txt
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node, Expo, and build output
+node_modules/
+.expo/
+dist/
+web-build/
+coverage/
+*.log
+
+# Local data and generated QR images
+*.db
+*.sqlite
+*.sqlite3
+backend/static/qr/
+
+# Operating system files
+.DS_Store
+Thumbs.db

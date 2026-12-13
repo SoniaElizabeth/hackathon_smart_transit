@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Smart Transit",
+    "slug": "smart-transit",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "smarttransit",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#142B4A"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
